@@ -4,9 +4,9 @@ Practice with Python program examples is always a good choice to scale up your l
 
 ## Basic Python Programs
 
-1. Add two numbers  
-2. Maximum of two numbers  
-3. Factorial of a number  
+✅ 1. Add two numbers  
+✅ 2. Maximum of two numbers  
+✅ 3. Factorial of a number  
 4. Find simple interest  
 5. Find compound interest  
 6. Check Armstrong Number  
